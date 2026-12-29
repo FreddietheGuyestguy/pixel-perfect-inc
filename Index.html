@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pixel Perfect Inc.</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080d1b;
+  color: white;
+}
+header {
+  padding: 35px 20px;
+  text-align: center;
+  background: #111d3b;
+}
+h1 { color: #55d6ff; font-size: 38px; }
+header p { color: #bdc9e8; }
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 25px;
+}
+h2 { color: #55d6ff; }
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 18px;
+}
+.product {
+  background: #152342;
+  border: 1px solid #29456e;
+  border-radius: 15px;
+  padding: 22px;
+}
+.price {
+  font-size: 25px;
+  color: #65e6a5;
+  font-weight: bold;
+}
+.tag {
+  color: #ffd36b;
+  font-size: 13px;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #9ba9c9;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>PIXEL PERFECT INC.</h1>
+  <p>Digital creations. Gaming experiences. Pixel perfection.</p>
+</header>
+
+<main>
+  <h2>Our Products</h2>
+  <div class="products">
+
+    <section class="product">
+      <h3>Gamer's Desktop Pack</h3>
+      <p>Gaming-themed wallpapers for your devices.</p>
+      <p class="price">£2.99</p>
+      <p class="tag">PLANNED PRODUCT</p>
+    </section>
+
+    <section class="product">
+      <h3>Pixel Runner Bundle</h3>
+      <p>Pixel Runner single-player game and wallpaper pack.</p>
+      <p class="price">£3.99</p>
+      <p class="tag">PLANNED PRODUCT</p>
+    </section>
+
+    <section class="product">
+      <h3>Pixel Runner Full Edition</h3>
+      <p>Single-player plus planned racing, PvP and co-op multiplayer.</p>
+      <p class="price">£5.00</p>
+      <p class="tag">PLANNED PRODUCT</p>
+    </section>
+
+  </div>
+
+  <h2>About Us</h2>
+  <p>Pixel Perfect Inc. is an independent creative project focused on digital products and original games.</p>
+  <p>We're building something pixel-perfect, one project at a time!</p>
+</main>
+
+<footer>
+  © 2026 Pixel Perfect Inc. | All rights reserved.
+</footer>
+</body>
+</html>
+
